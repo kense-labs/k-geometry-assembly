@@ -32,9 +32,7 @@ fn compose_parts(parents: const i64[:], masses: const i64[:], n: i64) -> Assembl
         var steps: i64 = 0;
         while cur != -1 {
             steps += 1;
-            if steps > n {
-                return AssemblySummary { ok: false, rc: 3, .. };
-            }
+            if steps > n { return AssemblySummary { ok: false, rc: 3, .. }; }
             cur = parents[cur];
         }
         if steps > max_d { max_d = steps; }
