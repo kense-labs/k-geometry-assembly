@@ -12,5 +12,10 @@ fn main() {
     let bad = geometry_assembly::compose_parts(cyc[..], m2[..], 2);
     assert(!bad.ok && bad.rc == 3);
     assert(geometry_assembly::assembly_diagnostic(bad.rc) == "cyclic_assembly_dependency");
+
+    let b1 = geometry_assembly::compose_parts(p[..], m[..], 0);
+    assert(!b1.ok && b1.rc == 1);
+    assert(geometry_assembly::assembly_diagnostic(0) == "ok");
+    assert(geometry_assembly::assembly_diagnostic(1) == "invalid_part_count_or_mass");
     print("E2E OK");
 }
