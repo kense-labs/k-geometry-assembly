@@ -1,6 +1,6 @@
 # k-geometry-assembly
 
-K1838 · 装配层级 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1838 · 装配层级 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 CAD 装配层级有向无环图 (DAG) 合成器，校验父子引用无环、汇总装配体总质量与最大层级深度，拒绝循环装配依赖。
 
@@ -11,7 +11,7 @@ CAD 装配层级有向无环图 (DAG) 合成器，校验父子引用无环、汇
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geometry_assembly;`：
 
 ```sh
-k add kense-labs/k-geometry-assembly --version "^0.1.0"
+k add kense-labs/k-geometry-assembly --version "^0.1.1"
 k lock
 k audit
 ```
