@@ -1,7 +1,7 @@
 namespace geometry_assembly;
 
 import std;
-import .internal.core;
+import .internal.geometry_assembly_core;
 
 struct AssemblySummary {
     ok:         bool = false,
@@ -41,7 +41,7 @@ fn compose_parts(parents: const i64[:], masses: const i64[:], n: i64) -> Assembl
         ok:         true,
         rc:         0,
         part_count: n,
-        total_mass: core::sum_mass(masses, n),
+        total_mass: geometry_assembly_core::sum_mass(masses, n),
         max_depth:  max_d,
     };
 }
